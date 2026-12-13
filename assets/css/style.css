@@ -105,7 +105,16 @@ nav a:hover{color:#fff;text-decoration:none}
 .ev{background:var(--navy-2);border-left:4px solid var(--blue);border-radius:12px;padding:18px 20px}
 .ev.w{border-color:var(--warn)}.ev.c{border-color:var(--crit)}.ev.o{border-color:var(--ok)}
 .ev h3{font-size:1rem}.ev p{font-size:.9rem;color:#a9bdd0}
-.dark .spec{box-shadow:none}
+/* tablas dentro de secciones oscuras */
+.dark .spec{background:var(--navy-2);color:#e8f1f9;box-shadow:none;border:1px solid rgba(255,255,255,.12)}
+.dark .spec th{background:#04111f;color:#7fd3ff;border-bottom:2px solid var(--blue)}
+.dark .spec td{color:#dce9f5;border-bottom:1px solid rgba(255,255,255,.1)}
+.dark .spec td:first-child{color:#fff}
+.dark .spec td:nth-child(2){color:#5fe0cc;font-weight:600}
+.dark .spec tbody tr:nth-child(even) td{background:rgba(255,255,255,.04)}
+.dark .spec tbody tr:hover td{background:rgba(77,184,245,.1)}
+.dark .tbl-wrap{border:1px solid rgba(255,255,255,.12)}
+.dark .tbl-wrap .spec{border:0}
 .video{margin-top:30px;border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,255,255,.1);background:#000}
 .video video{width:100%}
 .disclaimer{margin-top:30px;padding:18px 22px;border-radius:12px;background:rgba(217,138,0,.12);border:1px solid rgba(217,138,0,.45);color:#f4d9a0;font-size:.92rem}
