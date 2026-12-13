@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlucoSmart · Control inteligente de la glucosa en lazo cerrado</title>
+<meta name="description" content="GlucoSmart: sistema cerrado de control glucémico con IA, sensor electroquímico de tres electrodos y depósito de insulina autorrellenable. Objetivo: mantener la glucosa entre 80 y 130 mg/dL.">
+<meta name="theme-color" content="#081d33">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GlucoSmart · Vive tranquilo. Tu glucosa, en equilibrio.">
+<meta property="og:description" content="Control glucémico en lazo cerrado con IA, sensor electroquímico y depósito autorrellenable.">
+<meta property="og:image" content="/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="GlucoSmart, inicio"><img src="/assets/img/logo.svg" alt="" width="26" height="30"><span>Gluco<span>Smart</span></span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav aria-label="Principal">
+      <ul id="menu">
+        <li><a href="#proyecto">Proyecto</a></li>
+        <li><a href="#funcionamiento">Funcionamiento</a></li>
+        <li><a href="#sensor">Sensor</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#pruebas">Pruebas</a></li>
+        <li><a href="#hoja-de-ruta">Hoja de ruta</a></li>
+        <li><a class="btn btn-primary btn-sm" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap grid">
+    <div>
+      <span class="pill">Prototipo en I+D · Plan de desarrollo 1.000.000 €</span>
+      <h1>Vive tranquilo.<br>Tu glucosa, <em>en equilibrio.</em></h1>
+      <p>Sistema cerrado de control glucémico con inteligencia artificial, sensor electroquímico y depósito de insulina autorrellenable. Nuestro objetivo de diseño: nunca por debajo de 80 mg/dL y nunca por encima de 130 mg/dL.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#pruebas">Ver resultados de las pruebas</a>
+        <a class="btn btn-ghost" href="#contacto">Contactar con nosotros</a>
+      </div>
+      <div class="kpis-hero">
+        <div><b>80–130</b><span>mg/dL · banda objetivo</span></div>
+        <div><b>5 min</b><span>ciclo de control</span></div>
+        <div><b>250 U</b><span>depósito autorrellenable</span></div>
+      </div>
+    </div>
+    <div class="hero-img"><img src="/assets/img/glucosmart-hero.webp" alt="Sistema GlucoSmart: parche sensor, dispositivo con depósito de insulina y aplicación móvil mostrando 98 mg/dL en rango seguro" width="1536" height="1024" fetchpriority="high"></div>
+  </div>
+</section>
+
+<!-- PROYECTO -->
+<section id="proyecto">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">El proyecto</div>
+      <h2>Control autónomo en banda estrecha</h2>
+      <p class="lead">Gluco-Smart es un sistema de lazo cerrado que mide la glucosa de forma continua, predice su evolución a 45 minutos y ajusta la microinfusión de insulina de manera automática, bajo un supervisor de seguridad determinista que prevalece siempre sobre la IA.</p>
+    </div>
+    <div class="cards c3">
+      <article class="card"><div class="icon">◎</div><h3>Banda 80–130 mg/dL</h3><p>Microdosis anticipadas frente a picos posprandiales e hipoglucemias, con una ganancia predictiva calibrada para evitar la sobrecorrección.</p></article>
+      <article class="card"><div class="icon t">💧</div><h3>Depósito autorrellenable</h3><p>Cartucho de 250 U con puerto septum autosellante: se recarga sin retirar el parche.</p></article>
+      <article class="card"><div class="icon">⛨</div><h3>Seguridad determinista</h3><p>Bloqueo inmediato ante fallo del sensor u oclusión de la cánula, y suspensión preventiva de la infusión en zona baja.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- FUNCIONAMIENTO -->
+<section id="funcionamiento" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Arquitectura del sistema</div>
+      <h2>Flujo de lazo cerrado en 5 etapas</h2>
+      <p class="lead">Cada 5 minutos el sistema completa un ciclo íntegro de medición, análisis, decisión, validación y dosificación, con registro auditable de todas las decisiones y alarmas.</p>
+    </div>
+    <div class="flow">
+      <div class="step"><h3>Sensor electroquímico</h3><p>Mide la corriente intersticial en nanoamperios (nA) generada por la oxidación de la glucosa.</p></div>
+      <div class="step"><h3>Filtrado y sanidad</h3><p>Filtro EMA (α = 0,35) y validación en tiempo real: saturación, ruido y saltos bruscos.</p></div>
+      <div class="step"><h3>Predicción con IA</h3><p>Proyección de la glucosa a 45 min, con tendencia y modelo de insulina activa (IOB, ventana de 240 min).</p></div>
+      <div class="step"><h3>Capa de seguridad</h3><p>Límites de dosis, tope de IOB de 4,0 U y corte preventivo por debajo de 85 mg/dL.</p></div>
+      <div class="step"><h3>Microinfusión</h3><p>Pasos discretos de 0,05 U a través de la cánula blanda, con detección de oclusión.</p></div>
+    </div>
+    <div class="note">Ciclo completo cada 5 minutos · registro auditable de decisiones y alarmas</div>
+
+    <div class="cards c2" style="margin-top:44px">
+      <article class="card">
+        <div class="eyebrow">Inteligencia artificial y control</div>
+        <h3>Motor predictivo IA</h3>
+        <ul class="list" style="margin-top:12px">
+          <li><b>Horizonte de 45 min:</b> anticipa las subidas posprandiales antes de superar 130 mg/dL.</li>
+          <li><b>Ganancia calibrada (0,65):</b> dosificación gradual sin sobrecorrección.</li>
+          <li><b>Modelo de IOB:</b> descuenta la insulina activa en una ventana de 240 min.</li>
+          <li><b>Bolo de comida anticipado:</b> reparte el bolo según los gramos de carbohidratos anunciados (ratio 12 g/U).</li>
+        </ul>
+      </article>
+      <article class="card">
+        <div class="eyebrow">Supervisor determinista</div>
+        <h3>Reglas de seguridad que no se negocian</h3>
+        <ul class="list" style="margin-top:12px">
+          <li><b>Zona baja (&lt; 85 mg/dL):</b> suspensión total preventiva de la infusión.</li>
+          <li><b>Tope de IOB (4,0 U):</b> evita el apilamiento de dosis tras las comidas.</li>
+          <li><b>Dosis máxima por ciclo:</b> 1,5 U.</li>
+          <li><b>Fail-safe:</b> cero pasos ante fallo de sensor u oclusión.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SENSOR -->
+<section id="sensor">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Subsistema de medición</div>
+      <h2>Sensor subcutáneo de tres electrodos</h2>
+      <p class="lead">Un filamento flexible y biocompatible de 6 mm que convierte la concentración de glucosa intersticial en una corriente medible, procesada por un potenciostato AFE y diagnosticada de forma continua.</p>
+    </div>
+    <div class="two">
+      <ul class="list">
+        <li><b>Celda de 3 electrodos:</b> trabajo (Pt/Au), referencia Ag/AgCl y contraelectrodo.</li>
+        <li><b>Capa enzimática GOx:</b> oxidación selectiva de la glucosa mediante glucosa oxidasa, con membrana selectiva de poliuretano.</li>
+        <li><b>Potenciostato AFE:</b> conversión de nanoamperios a glucosa con filtro EMA (α = 0,35).</li>
+        <li><b>Diagnóstico activo:</b> detección de saturación (&gt; 400 nA), ruido residual (σ &gt; 12 mg/dL) y saltos bruscos (&gt; 5 mg/dL/min). Si el dato no es válido, el sistema no dosifica.</li>
+      </ul>
+      <div class="card">
+        <div class="eyebrow">Arquitectura de capas del filamento</div>
+        <div class="layers">
+          <div class="layer l4">4 · Membrana selectiva de poliuretano</div>
+          <div class="layer l3">3 · Hidrogel enzimático Glucosa Oxidasa</div>
+          <div class="layer l2">2 · Trazas conductoras Au/Pt y Ag/AgCl</div>
+          <div class="layer l1">1 · Sustrato flexible biocompatible (6 mm)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cards c2" style="margin-top:44px">
+      <article class="card"><div class="icon t">⚙</div><h3>Actuador de alta precisión</h3><p>Resolución discreta de 0,05 U por paso, hasta 30 pasos por ciclo.</p></article>
+      <article class="card"><div class="icon">⚠</div><h3>Detección de oclusión</h3><p>Corte automático por encima de 18 psi y alerta de reserva baja (≤ 15 U).</p></article>
+      <article class="card"><div class="icon">💉</div><h3>Puerto septum autosellante</h3><p>Recarga de hasta 250 U sin retirar el parche.</p></article>
+      <article class="card"><div class="icon t">〰</div><h3>Cánula subcutánea PTFE</h3><p>Tubo flexible de 6 mm con válvula antirretorno.</p></article>
+    </div>
+
+    <h3 style="margin:44px 0 14px">Parámetros del modelo de sensor</h3>
+    <div class="tbl-wrap"><table class="spec">
+      <thead><tr><th>Parámetro</th><th>Valor</th><th>Descripción</th></tr></thead>
+      <tbody>
+        <tr><td>Sensibilidad</td><td>0,45 nA por mg/dL</td><td>Relación corriente–glucosa del sensor</td></tr>
+        <tr><td>Corriente basal</td><td>2,0 nA</td><td>Offset que se resta antes de convertir a glucosa</td></tr>
+        <tr><td>Ruido de corriente</td><td>σ = 1,6 nA</td><td>Ruido eléctrico simulado</td></tr>
+        <tr><td>Rango válido de corriente</td><td>−1 a 400 nA</td><td>Fuera de rango → sensor inválido</td></tr>
+        <tr><td>Rango físico de glucosa</td><td>20 – 500 mg/dL</td><td>Límites de plausibilidad</td></tr>
+        <tr><td>Filtro EMA</td><td>α = 0,35</td><td>Suavizado exponencial de la corriente</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Beneficios</div>
+      <h2>Más salud, más bienestar, mayor libertad</h2>
+      <p class="lead">Qué aporta GlucoSmart a las personas con diabetes y a los profesionales que las acompañan. Son objetivos de diseño del sistema; los resultados disponibles hasta hoy proceden de simulación (ver sección de pruebas).</p>
+    </div>
+    <div class="cards c3">
+      <article class="card"><h3>Glucosa estable</h3><p>Control en banda estrecha de 80 a 130 mg/dL, con la banda como requisito central del diseño.</p></article>
+      <article class="card"><h3>Anticipación, no reacción</h3><p>La IA proyecta la glucosa a 45 minutos y dosifica antes de que se produzcan picos o descensos.</p></article>
+      <article class="card"><h3>Prevención de hipoglucemias</h3><p>La infusión se suspende de forma preventiva cuando la glucosa es o se prevé baja (&lt; 85 mg/dL).</p></article>
+      <article class="card"><h3>Seguridad por diseño</h3><p>Topes de dosis e IOB, y bloqueo automático ante sensor no fiable u oclusión de la cánula.</p></article>
+      <article class="card"><h3>Menos tareas manuales</h3><p>Medición, decisión y dosificación automáticas cada 5 minutos; recarga del depósito sin retirar el parche.</p></article>
+      <article class="card"><h3>Trazabilidad total</h3><p>Cada ciclo deja un registro auditable con la decisión, su motivo y las alarmas generadas.</p></article>
+      <article class="card"><h3>Conectividad móvil</h3><p>Aplicación móvil por BLE cifrado para consultar la glucosa y el estado de la insulina (p. ej. «98 mg/dL · en rango seguro»).</p></article>
+      <article class="card"><h3>Dosificación precisa</h3><p>Microdosis de 0,05 U por paso, adecuadas para correcciones finas sin sobredosificar.</p></article>
+      <article class="card"><h3>Diseñado para certificar</h3><p>Desarrollo alineado con MDR 2017/745, ISO 13485, ISO 14971, IEC 62304 e IEC 60601-1.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PRUEBAS -->
+<section id="pruebas" class="dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" style="color:#5fe0cc">Validación en software · 72 ciclos · 6 horas</div>
+      <h2>Resultados de la simulación de lazo cerrado</h2>
+      <p class="lead">Simulación de 6 horas (72 ciclos de 5 min) con dos comidas, un fallo de sensor y una oclusión de cánula, ejecutada con el simulador del proyecto. Todos los ciclos se mantuvieron dentro de los parámetros marcados: 80–130 mg/dL.</p>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><b id="kTir">100%</b><span>Tiempo en rango 80–130 mg/dL (72/72 ciclos)</span></div>
+      <div class="kpi"><b id="kMinMax">83,6–129,2</b><span>Glucosa real mínima y máxima (mg/dL)</span></div>
+      <div class="kpi"><b id="kIns">3,60 U</b><span>Insulina total infundida</span></div>
+      <div class="kpi"><b id="kSusp">10</b><span>Ciclos con suspensión preventiva por riesgo de hipoglucemia</span></div>
+    </div>
+
+    <div class="chart-box">
+      <h3>Glucosa durante las 6 horas simuladas</h3>
+      <div id="chart" role="img" aria-label="Gráfica de glucosa real y de sensor durante 360 minutos, siempre dentro de la banda 80 a 130 mg/dL"></div>
+      <div class="legend">
+        <span><i style="background:#4db8f5"></i>Glucosa real</span>
+        <span><i style="background:#f5b942"></i>Lectura del sensor (filtrada)</span>
+        <span><i style="background:rgba(95,224,204,.55);height:10px"></i>Banda objetivo 80–130</span>
+        <span><i style="background:rgba(95,224,204,.2);height:10px"></i>Comidas (25 g y 18 g)</span>
+        <span><i style="background:#f5b942;height:10px;width:5px"></i>Insulina infundida</span>
+        <span><i style="background:#d64545"></i>Fallo de sensor</span>
+        <span><i style="background:#a56cf0"></i>Oclusión</span>
+      </div>
+    </div>
+
+    <div class="events">
+      <div class="ev c"><h3>Min 120 · Saturación del sensor</h3><p>El sensor entrega 435 nA (&gt; 400 nA). El sistema lo marca como inválido, pasa a FALLO_SENSOR y no dosifica. La glucosa real se mantiene en 117 mg/dL.</p></div>
+      <div class="ev w"><h3>Min 200–205 · Oclusión de cánula</h3><p>Presión simulada de 22 psi (umbral 18 psi). Se activa BLOQUEO_ACTUADOR con alarma crítica; la glucosa real se mantiene entre 87 y 89 mg/dL.</p></div>
+      <div class="ev o"><h3>10 ciclos · Suspensión preventiva</h3><p>Ante una predicción de hipoglucemia (PRED_HIPO) el sistema suspende la infusión: minutos 170–180, 240–255, 320, 325 y 335.</p></div>
+    </div>
+
+    <h3 style="margin:44px 0 14px">Escenario y parámetros de la prueba</h3>
+    <div class="tbl-wrap"><table class="spec">
+      <thead><tr><th>Parámetro</th><th>Valor</th><th>Comentario</th></tr></thead>
+      <tbody>
+        <tr><td>Duración / ciclos</td><td>360 min · 72 ciclos</td><td>Un ciclo de control cada 5 min</td></tr>
+        <tr><td>Banda objetivo</td><td>80 – 130 mg/dL</td><td>Glucosa objetivo de 100 mg/dL</td></tr>
+        <tr><td>Glucosa inicial</td><td>102 mg/dL</td><td>Equilibrio basal simulado: 98 mg/dL</td></tr>
+        <tr><td>Comida 1</td><td>25 g carbohidratos · min 30</td><td>Absorción en 75 min</td></tr>
+        <tr><td>Comida 2</td><td>18 g carbohidratos · min 210</td><td>Absorción en 60 min</td></tr>
+        <tr><td>Fallo de sensor</td><td>Ciclo 24 (min 120)</td><td>Saturación forzada: 435 nA</td></tr>
+        <tr><td>Oclusión de cánula</td><td>Ciclos 40–41 (min 200–205)</td><td>22 psi frente a umbral de 18 psi</td></tr>
+        <tr><td>Horizonte de predicción</td><td>45 min</td><td>Ganancia predictiva 0,65</td></tr>
+        <tr><td>Duración de la insulina</td><td>240 min</td><td>Pico de acción a los 50 min · ISF 40 mg/dL por U</td></tr>
+        <tr><td>Límites de seguridad</td><td>1,5 U por ciclo · IOB ≤ 4,0 U</td><td>Suspensión preventiva por debajo de 85 mg/dL</td></tr>
+        <tr><td>Depósito</td><td>250 U · autorrelleno activo</td><td>Inicio con 16 U; recarga de 235,5 U en el ciclo 2</td></tr>
+        <tr><td>Semilla aleatoria</td><td>42</td><td>Resultados reproducibles</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 style="margin:44px 0 14px">Resultados detallados</h3>
+    <div class="tbl-wrap"><table class="spec">
+      <thead><tr><th>Indicador</th><th>Resultado</th></tr></thead>
+      <tbody>
+        <tr><td>Ciclos en rango 80–130 mg/dL</td><td>72 de 72 (100 %)</td></tr>
+        <tr><td>Glucosa real mínima / máxima</td><td>83,6 / 129,2 mg/dL</td></tr>
+        <tr><td>Insulina total infundida</td><td>3,60 U (3,55 U de bolos de comida + 0,05 U de corrección)</td></tr>
+        <tr><td>Volumen final en el depósito</td><td>247,9 U de 250 U</td></tr>
+        <tr><td>Estados de control observados</td><td>ACTIVO · SUSPENDIDO_SEGURIDAD · FALLO_SENSOR · BLOQUEO_ACTUADOR</td></tr>
+        <tr><td>IOB máximo alcanzado</td><td>2,04 U (tope de seguridad: 4,0 U)</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="video">
+      <video controls preload="metadata" poster="/assets/video/poster.jpg" width="1280" height="720">
+        <source src="/assets/video/simulacion-lazo-cerrado.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este vídeo. <a href="/assets/video/simulacion-lazo-cerrado.mp4">Descárgalo aquí</a>.
+      </video>
+    </div>
+    <p style="margin-top:10px;font-size:.88rem;color:#a9bdd0">Vídeo de la simulación de páncreas artificial en lazo cerrado de 6 h.</p>
+
+    <div class="disclaimer"><b>Alcance de las pruebas.</b> Estos resultados proceden de una simulación por software con un modelo de paciente sintético y una única ejecución reproducible (semilla 42). Demuestran el comportamiento del algoritmo y de las reglas de seguridad, pero <b>no constituyen validación clínica</b>. Los ensayos in vitro, la biocompatibilidad (ISO 10993) y la solicitud clínica forman parte de las fases siguientes de la hoja de ruta.</div>
+
+    <p style="margin-top:26px"><a class="btn btn-ghost" href="/docs/plan-tecnico-glucosmart.pdf">Plan técnico y presupuesto (PDF)</a>
+    <a class="btn btn-ghost" href="/docs/simulacion_6h_log.jsonl" download>Log de la simulación (JSONL)</a>
+    <a class="btn btn-ghost" href="/docs/simulador_corregido.py" download>Código del simulador (Python)</a></p>
+  </div>
+</section>
+
+<!-- HOJA DE RUTA -->
+<section id="hoja-de-ruta">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Plan de ejecución</div>
+      <h2>Hoja de ruta de desarrollo · 18 meses</h2>
+    </div>
+    <div class="road">
+      <article class="card phase"><small>Fase 1 · Meses 1–4</small><h3>Banco in vitro</h3><p>Calibración del sensor en nA y electrónica AFE.</p></article>
+      <article class="card phase"><small>Fase 2 · Meses 5–9</small><h3>Prototipo integrado</h3><p>Depósito autorrellenable, cánula y motor paso a paso.</p></article>
+      <article class="card phase"><small>Fase 3 · Meses 10–14</small><h3>Validación IA y seguridad</h3><p>Ensayos de lazo cerrado y pruebas de oclusión.</p></article>
+      <article class="card phase"><small>Fase 4 · Meses 15–18</small><h3>Dossier regulatorio</h3><p>Biocompatibilidad ISO 10993 y solicitud clínica.</p></article>
+    </div>
+
+    <h3 style="margin:56px 0 18px">Distribución del presupuesto · 1.000.000 €</h3>
+    <div class="bars">
+      <div class="bar"><span>I+D hardware, sensor y cánula</span><div class="track"><div class="fill" style="width:32%"></div></div><b>320.000 € · 32 %</b></div>
+      <div class="bar"><span>IA, firmware y ciberseguridad</span><div class="track"><div class="fill" style="width:24%"></div></div><b>240.000 € · 24 %</b></div>
+      <div class="bar"><span>Calidad ISO 13485 y regulatorio</span><div class="track"><div class="fill" style="width:18%"></div></div><b>180.000 € · 18 %</b></div>
+      <div class="bar"><span>Ensayos in vitro y banco de pruebas</span><div class="track"><div class="fill" style="width:16%"></div></div><b>160.000 € · 16 %</b></div>
+      <div class="bar"><span>Propiedad intelectual y contingencia</span><div class="track"><div class="fill" style="width:10%"></div></div><b>100.000 € · 10 %</b></div>
+    </div>
+
+    <div class="tbl-wrap" style="margin-top:34px"><table class="spec">
+      <thead><tr><th>Partida</th><th>Importe</th><th>Alcance técnico</th><th>Entregable</th></tr></thead>
+      <tbody>
+        <tr><td>Hardware y fluídica</td><td>320.000 €</td><td>Filamento de 3 electrodos, microactuador y septum</td><td>20 prototipos funcionales</td></tr>
+        <tr><td>IA y software embebido</td><td>240.000 €</td><td>Firmware MCU, predictor IA y app móvil BLE</td><td>Controlador IEC 62304</td></tr>
+        <tr><td>Regulatorio y calidad</td><td>180.000 €</td><td>Sistema ISO 13485, gestión de riesgos ISO 14971</td><td>Dossier técnico MDR clase IIb/III</td></tr>
+        <tr><td>Ensayos preclínicos</td><td>160.000 €</td><td>Biocompatibilidad ISO 10993 y banco in vitro</td><td>Informe de precisión y fatiga</td></tr>
+        <tr><td>Patentes y reserva</td><td>100.000 €</td><td>Solicitud PCT del depósito y margen de imprevistos</td><td>Protección IP y fondo de riesgo</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 style="margin:56px 0 14px">Estándares clave para producto sanitario</h3>
+    <ul class="list">
+      <li><b>Reglamento MDR (UE) 2017/745:</b> clasificación prevista clase IIb/III para infusión automática en lazo cerrado.</li>
+      <li><b>IEC 62304 e ISO 14971:</b> ciclo de vida de software crítico y análisis formal de fallos.</li>
+      <li><b>IEC 60601-1 y ciberseguridad:</b> seguridad eléctrica, compatibilidad electromagnética y cifrado BLE.</li>
+      <li><b>Control de hitos financieros:</b> liberación presupuestaria condicionada a métricas en banco in vitro.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="contact">
+  <div class="wrap box">
+    <div class="cinfo">
+      <div class="eyebrow" style="color:#7fe0d1">Contacto</div>
+      <h2 style="color:#fff">Hablemos de GlucoSmart</h2>
+      <p>¿Eres inversor, centro clínico, socio tecnológico o simplemente quieres saber más? Escríbenos o llámanos.</p>
+      <p>Correo<br><a href="mailto:glucosmart@glucosmart.com">glucosmart@glucosmart.com</a></p>
+      <p>Teléfono<br><a href="tel:+34699699996">699 699 996</a></p>
+    </div>
+    <form id="contactForm" action="mailto:glucosmart@glucosmart.com" method="post" enctype="text/plain">
+      <label>Nombre<input name="nombre" id="f-nombre" required autocomplete="name"></label>
+      <label>Correo electrónico<input type="email" name="email" id="f-email" required autocomplete="email"></label>
+      <label>Mensaje<textarea name="mensaje" id="f-msg" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+      <small>Al enviar se abrirá tu aplicación de correo con el mensaje preparado para glucosmart@glucosmart.com.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div><b style="color:#fff">GlucoSmart™</b><br>Tecnología que cuida de ti</div>
+      <div><a href="mailto:glucosmart@glucosmart.com">glucosmart@glucosmart.com</a><br><a href="tel:+34699699996">699 699 996</a></div>
+    </div>
+    <p class="legal">GlucoSmart es un proyecto en fase de investigación y desarrollo. No es un producto sanitario autorizado ni está disponible para uso clínico o comercial, y su información no sustituye el consejo de un profesional sanitario. Los resultados mostrados proceden de simulaciones por software.</p>
+    <p class="legal">© <span id="year">2026</span> GlucoSmart. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="/assets/js/data.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
